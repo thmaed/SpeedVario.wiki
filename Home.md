@@ -1,6 +1,6 @@
 # Privacy Policy — Speed Vario
 
-*Last updated: April 2025*
+*Last updated: May 2026*
 
 ## Overview
 
