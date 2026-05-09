@@ -20,6 +20,8 @@ Speed Vario is a precise, real-time GPS speed and altitude logger for iPhone —
 
 Speed Vario is an independent, one-person project provided as-is. There is no formal support service, no guaranteed response time, and no SLA of any kind.
 
+Any feedback or suggestions aimed at improving the app are genuinely welcome — the developer reads everything and appreciates hearing from users.
+
 ---
 
 ## Contact
