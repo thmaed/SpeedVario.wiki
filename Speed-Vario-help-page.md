@@ -57,4 +57,3 @@ There is no guarantee of a reply, but all reports are read and genuinely appreci
 **How do I delete my data?** In the History tab, swipe left on any session to delete it, or uninstall the app to remove all data permanently.
 
 ---
-
