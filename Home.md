@@ -4,34 +4,45 @@
 
 ## Overview
 
-Speed Vario ("the app") is a GPS speed and altitude logging application for iPhone. Your privacy is important. This policy explains what data is collected, how it is used, and how it is protected.
+Speed Vario ("the app") is a GPS speed and altitude logging application for iPhone and Apple Watch. Your privacy is important. This policy explains what data is used, how it is processed, and how it is protected.
 
-## Data collected
+Speed Vario has **no account, no analytics, no advertising and no third‑party trackers**. Your recordings live on your device.
 
-- **Location (GPS)** — Real-time and background location is used exclusively to compute speed, altitude, heading and to record your session route. This data is stored locally on your device only.
-- **Motion sensors** — The barometer and accelerometer are used to improve altitude accuracy. This data is processed on-device and never stored separately.
-- **Health data (heart rate & active energy)** — Read from Apple Health (HealthKit) through a paired Apple Watch while you record, to show them live and save them with the session. Read-only, stored locally, never transmitted. See the "Health data" section below.
+## Data used
+
+- **Location (GPS)** — Real‑time and background location is used exclusively to compute speed, altitude and heading, and to record your session route. Track data is stored locally on your device.
+- **Motion sensors** — The barometer and accelerometer are used to improve altitude and vertical‑speed accuracy. This data is processed on‑device and is not stored separately.
+- **Health data (heart rate & active energy)** — When you record with a paired Apple Watch, these are read from Apple Health (HealthKit) to show them live and save them with the session. See "Health data" below.
 
 ## Health data (HealthKit)
 
-When you record an activity with a paired Apple Watch, Speed Vario uses Apple HealthKit to read your **heart rate** and **active energy**, so they can be shown live and saved alongside the session on your device. To sample heart rate continuously, watchOS requires a workout session; Speed Vario starts one only for the duration of the recording and **discards it at the end — no workout is written to Apple Health**.
+When you record an activity with a paired Apple Watch, Speed Vario reads your **heart rate** and **active energy** from Apple HealthKit so they can be shown live and stored alongside the session on your device.
 
-Health data is processed and stored only in the app's local database on your device. It is never transmitted to any server, never shared with third parties, never used for advertising or data-mining, and never stored in iCloud. You grant access explicitly and can revoke it at any time in the Health app or in iOS Settings; deleting a recorded session also deletes its health data.
+If you enable "Save to Apple Health" (Settings → on by default), Speed Vario also **writes your completed activity to Apple Health as a workout**, including the GPS route, distance, duration, elevation gain, active energy and average heart rate. You can disable this at any time in Settings, and you can revoke HealthKit access at any time in the Apple Health app or in iOS Settings. Health data is read from / written to Apple Health only; it is never sent to any server controlled by the developer, never shared for advertising, and never stored in iCloud by the app. Deleting a recorded session deletes its health data from the app's own database.
+
+## Network use
+
+Speed Vario works offline for its core features (live readout and recording). Country detection for your tracks is performed **entirely on‑device** (no network). A few **optional** features send the relevant coordinates to third‑party services, and only when you use them:
+
+- **Maps, 3D terrain and satellite fly‑through video** use Apple **MapKit**, which sends location to Apple to fetch map imagery and elevation, under Apple's privacy policy.
+- **Place names** — ski resort / lift names and departure/arrival aerodrome names are looked up from **OpenStreetMap** (Overpass API). Only the queried coordinates are sent; the result is cached on your device so the lookup runs once.
+
+No other data is transmitted. There is no developer server, and no location or sensor data is uploaded to the developer.
 
 ## Data we do NOT collect
 
-- We do not collect any personal information (name, email, account).
-- We do not transmit any location or sensor data to external servers.
-- We do not use analytics services, advertising SDKs or third-party trackers.
-- We do not share any data with third parties.
+- No personal information (name, email, account).
+- No analytics services, advertising SDKs or third‑party trackers.
+- No data is uploaded to or stored on any server operated by the developer.
+- No data is sold or shared for marketing.
 
 ## Data storage
 
-Session recordings (track points, speed, altitude, and — when recorded with an Apple Watch — heart rate and active energy) are stored exclusively in the local SwiftData database on your device. Exported GPX and CSV files are saved temporarily in the system's temporary directory and are deleted when the app is closed or when iOS clears temporary storage.
+Session recordings (track points, speed, altitude, and — when recorded with an Apple Watch — heart rate and active energy) are stored exclusively in the local SwiftData database on your device. Exported files (GPX, CSV, KMZ, IGC, history archive .zip and fly‑through videos) are written to the system temporary directory or shared via the iOS share sheet to a destination you choose; the app does not retain copies elsewhere.
 
 ## Data retention and deletion
 
-Sessions are automatically deleted after the retention period configured in the app's Settings (options: 7 days, 30 days, 3 months, 6 months, 1 year, or Unlimited). The default is 30 days. You can change this period at any time in Settings → History. You can also manually delete any session at any time from the History tab. Deleting the app removes all stored data permanently.
+Sessions are automatically deleted after the retention period set in the app's Settings (7 days, 30 days, 3 months, 6 months, 1 year, or Unlimited; default 30 days). You can change this at any time in Settings → History, and you can delete any session manually from the History tab. GPS history is excluded from unencrypted iTunes / Finder backups. Deleting the app removes all stored data permanently.
 
 ## Children
 
@@ -47,45 +58,3 @@ Questions? Contact: [variospeed67@gmail.com](mailto:variospeed67@gmail.com)
 
 ---
 
-# Politique de confidentialité — Speed Vario (Français)
-
-*Dernière mise à jour : juin 2026*
-
-Speed Vario est une application iPhone de mesure de vitesse et d'altitude par GPS. Votre vie privée est importante. Cette politique explique quelles données sont collectées, comment elles sont utilisées et protégées.
-
-## Données collectées
-
-- **Localisation (GPS)** — La position en temps réel et en arrière-plan est utilisée exclusivement pour calculer la vitesse, l'altitude, le cap et enregistrer votre trajet. Ces données sont stockées localement sur votre appareil uniquement.
-- **Capteurs de mouvement** — Le baromètre et l'accéléromètre sont utilisés pour améliorer la précision altimétrique. Ces données sont traitées sur l'appareil et ne sont jamais stockées séparément.
-- **Données de santé (fréquence cardiaque et énergie active)** — Lues depuis Apple Santé (HealthKit) via une Apple Watch appairée pendant l'enregistrement, pour les afficher en direct et les enregistrer avec la session. En lecture seule, stockées localement, jamais transmises. Voir la section « Données de santé » ci-dessous.
-
-## Données de santé (HealthKit)
-
-Lorsque vous enregistrez une activité avec une Apple Watch appairée, Speed Vario utilise Apple HealthKit pour lire votre **fréquence cardiaque** et votre **énergie active**, afin de les afficher en direct et de les enregistrer avec la session sur votre appareil. Pour mesurer la fréquence cardiaque en continu, watchOS nécessite une séance d'entraînement ; Speed Vario en démarre une uniquement le temps de l'enregistrement, puis **la supprime à la fin — aucune séance n'est écrite dans Apple Santé**.
-
-Les données de santé sont traitées et stockées uniquement dans la base de données locale de l'app, sur votre appareil. Elles ne sont jamais transmises à un serveur, jamais partagées avec des tiers, jamais utilisées à des fins publicitaires ou d'exploitation de données, et jamais stockées dans iCloud. Vous accordez l'accès explicitement et pouvez le révoquer à tout moment dans l'app Santé ou les Réglages iOS ; supprimer une session enregistrée supprime aussi ses données de santé.
-
-## Données que nous ne collectons PAS
-
-- Aucune information personnelle (nom, email, compte).
-- Aucune donnée de localisation ou de capteur n'est transmise à des serveurs externes.
-- Aucun service d'analytique, SDK publicitaire ou traceur tiers.
-- Aucun partage de données avec des tiers.
-
-## Stockage des données
-
-Les enregistrements de sessions (points de trace, vitesse, altitude, et — lorsqu'enregistrées avec une Apple Watch — fréquence cardiaque et énergie active) sont stockés exclusivement dans la base de données SwiftData locale sur votre appareil. Les fichiers GPX et CSV exportés sont sauvegardés temporairement dans le répertoire temporaire du système.
-
-## Conservation et suppression
-
-Les sessions sont automatiquement supprimées après la période de rétention configurée dans les Réglages de l'app (options : 7 jours, 30 jours, 3 mois, 6 mois, 1 an ou Illimité). La valeur par défaut est 30 jours. Vous pouvez modifier cette période à tout moment dans Réglages → Historique. Vous pouvez également supprimer manuellement n'importe quelle session depuis l'onglet Historique. La désinstallation de l'app supprime toutes les données de façon permanente.
-
-## Enfants
-
-L'app ne cible pas les enfants de moins de 13 ans et ne collecte pas sciemment leurs données.
-
-## Contact
-
-Questions ? Contactez : [variospeed67@gmail.com](mailto:variospeed67@gmail.com)
-
--
