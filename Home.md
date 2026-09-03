@@ -4,8 +4,7 @@
 
 ## Overview
 
-Speed Vario ("the app") is a GPS speed and altitude logging application for iPhone and Apple Watch. Your privacy is important. This policy explains what data is used, how it is processed, and how it is protected.
-
+Speed Vario ("the app") is a GPS speed and altitude logging application for iPhone and Apple Watch. Your privacy is important. This policy expl
 Speed Vario has **no account, no analytics, no advertising and no third‑party trackers**. Your recordings live on your device.
 
 ## Data used
@@ -13,7 +12,8 @@ Speed Vario has **no account, no analytics, no advertising and no third‑party 
 - **Location (GPS)** — Real‑time and background location is used exclusively to compute speed, altitude and heading, and to record your session route. Track data is stored locally on your device.
 - **Motion sensors** — The barometer and accelerometer are used to improve altitude and vertical‑speed accuracy. This data is processed on‑device and is not stored separately.
 - **Water sensors (Apple Watch Ultra, Water mode)** — While recording in Water mode, the watch's depth and water‑temperature sensors report submersion state, depth and water temperature. Unlike the motion data above, these readings *are* saved with the session, exactly like speed or altitude. They are measured and stored on your device and are never transmitted.
-- **Health data (heart rate & active energy)** — When you record with a paired Apple Watch, these are read from Apple Health (HealthKit) to show them live and save them with the session. See "Health data" below.
+- **ains what data is used, how it is processed, and how it is protected.
+Health data (heart rate & active energy)** — When you record with a paired Apple Watch, these are read from Apple Health (HealthKit) to show them live and save them with the session. See "Health data" below.
 
 ## Health data (HealthKit)
 
@@ -27,6 +27,7 @@ Speed Vario works offline for its core features (live readout and recording). Co
 
 - **Maps, 3D terrain and satellite fly‑through video** use Apple **MapKit**, which sends location to Apple to fetch map imagery and elevation, under Apple's privacy policy. With no network connection the app falls back to a **basemap bundled inside the app** (public‑domain Natural Earth data): coastlines, lakes, rivers, glaciers, urban areas, major roads, cities and airports. That fallback requires no connection and sends nothing anywhere.
 - **Place names** — ski resort / lift names and departure/arrival aerodrome names are looked up from **OpenStreetMap** (Overpass API). Only the queried coordinates are sent; the result is cached on your device so the lookup runs once.
+- **Aerodromes and runways** — in Aviation mode the app names the fields you took off from, landed at or touched, and the runway used, from a **database bundled inside the app** (derived from public-domain OurAirports data). It is read-only and queried entirely on your device: identifying an airfield sends nothing anywhere, and the flight it belongs to is never transmitted.
 
 No other data is transmitted. There is no developer server, and no location or sensor data is uploaded to the developer.
 
@@ -90,6 +91,7 @@ Speed Vario fonctionne hors ligne pour ses fonctions principales (affichage en d
 
 - **Cartes, relief 3D et vidéo de survol satellite** utilisent Apple **MapKit**, qui envoie la position à Apple pour récupérer l'imagerie et l'élévation, selon la politique de confidentialité d'Apple. Sans connexion, l'app bascule sur un **fond de carte embarqué** (données Natural Earth, domaine public) : traits de côte, lacs, fleuves, glaciers, zones urbaines, grands axes, villes et aéroports. Ce repli ne demande aucune connexion et n'envoie rien nulle part.
 - **Noms de lieux** — les noms de stations / remontées de ski et d'aérodromes de départ/arrivée sont recherchés via **OpenStreetMap** (API Overpass). Seules les coordonnées interrogées sont envoyées ; le résultat est mis en cache sur votre appareil pour ne lancer la recherche qu'une fois.
+- **Aérodromes et pistes** — en mode Aviation, l'app nomme les terrains d'où vous avez décollé, où vous vous êtes posé ou que vous avez touchés, ainsi que la piste utilisée, à partir d'une **base embarquée dans l'app** (dérivée des données OurAirports, domaine public). Elle est en lecture seule et interrogée entièrement sur votre appareil : identifier un terrain n'envoie rien nulle part, et le vol auquel il appartient n'est jamais transmis.
 
 Aucune autre donnée n'est transmise. Il n'y a pas de serveur du développeur, et aucune donnée de localisation ou de capteur n'est envoyée au développeur.
 
