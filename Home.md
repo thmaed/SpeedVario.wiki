@@ -4,7 +4,8 @@
 
 ## Overview
 
-Speed Vario ("the app") is a GPS speed and altitude logging application for iPhone and Apple Watch. Your privacy is important. This policy expl
+Speed Vario ("the app") is a GPS speed and altitude logging application for iPhone and Apple Watch. Your privacy is important. This policy explains what data is used, how it is processed, and how it is protected.
+
 Speed Vario has **no account, no analytics, no advertising and no third‑party trackers**. Your recordings live on your device.
 
 ## Data used
@@ -12,8 +13,7 @@ Speed Vario has **no account, no analytics, no advertising and no third‑party 
 - **Location (GPS)** — Real‑time and background location is used exclusively to compute speed, altitude and heading, and to record your session route. Track data is stored locally on your device.
 - **Motion sensors** — The barometer and accelerometer are used to improve altitude and vertical‑speed accuracy. This data is processed on‑device and is not stored separately.
 - **Water sensors (Apple Watch Ultra, Water mode)** — While recording in Water mode, the watch's depth and water‑temperature sensors report submersion state, depth and water temperature. Unlike the motion data above, these readings *are* saved with the session, exactly like speed or altitude. They are measured and stored on your device and are never transmitted.
-- **ains what data is used, how it is processed, and how it is protected.
-Health data (heart rate & active energy)** — When you record with a paired Apple Watch, these are read from Apple Health (HealthKit) to show them live and save them with the session. See "Health data" below.
+- **Health data (heart rate & active energy)** — When you record with a paired Apple Watch, these are read from Apple Health (HealthKit) to show them live and save them with the session. See "Health data" below.
 
 ## Health data (HealthKit)
 
